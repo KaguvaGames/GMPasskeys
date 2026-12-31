@@ -1,0 +1,11 @@
+{
+  "name": "gmpasskeys-example-server",
+  "version": "1.0.0",
+  "description": "A small example server for GMPasskeys: accounts without passwords",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node server.mjs", "test": "node --test" },
+  "dependencies": { "@simplewebauthn/server": "14.2.1" }
+}

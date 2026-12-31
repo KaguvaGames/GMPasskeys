@@ -1,0 +1,10 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GMPasskeys_pretend",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GMPasskeys_pretend",
+  "parent":{"name":"GMPasskeys","path":"folders/GMPasskeys.yy",},
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

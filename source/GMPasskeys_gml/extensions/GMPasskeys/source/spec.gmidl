@@ -1,0 +1,29 @@
+[gml_api]
+module GMPasskeys;
+
+// GMPasskeys: passkeys (WebAuthn) through the window of the system.
+//
+//   Windows   webauthn.dll: Windows Hello, a phone nearby, a security key (Windows 10 1903+)
+//   macOS     AuthenticationServices (macOS 12+)       iOS   AuthenticationServices (iOS 15+)
+//   Android   Credential Manager (androidx.credentials, Android 9+)
+//   HTML5     navigator.credentials                    Linux nothing: "not supported"
+//
+// Games use the functions of the script GMPasskeys_use. These are the ones behind them; only one question runs at a time.
+
+// JSON: { supported, built_in, system, reason }
+[global, bind = typed_gml]
+function __passkeys_native_info() : string;
+
+// kind "create" or "get". question: the JSON of the server; lines: the same as "word=value" lines, for systems without a JSON reader
+[global, bind = typed_gml]
+function __passkeys_native_start(kind : string, question : string, lines : string) : real;
+
+// "" while the window is open, then once JSON: { response } or { error, message }
+[global, bind = typed_gml]
+function __passkeys_native_look() : string;
+
+[global, bind = typed_gml]
+function __passkeys_native_cancel() : real;
+
+[global, bind = typed_gml, final]
+function __passkeys_native_end() : unit;
