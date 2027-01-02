@@ -1,4 +1,7 @@
 // A round vault door, and a robot who needs no password. Everything is worked out here, there are no models or pictures.
+#ifdef GL_ES
+precision highp float; // phones start with half precision, which ends at 65504
+#endif
 varying vec2 v_uv;
 uniform vec2 u_size;      // of the picture
 uniform vec3 u_from;      // camera

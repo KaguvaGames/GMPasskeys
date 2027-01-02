@@ -70,6 +70,8 @@ Three kinds of tests, none with a real person's passkey:
 | A real iPhone 13, without its passkey window | 187 | 0 |
 | A real Pixel 9, without its passkey window | 187 | 0 |
 
+On 2 January 2027 the test also opened the demo's pages on the iPhone 13, with the pretend device. All show right, the vault at 45 to 59 frames a second and the other pages at 60. Before that day the vault was black there, as phones count with fewer digits in a shader unless it asks for more.
+
 ## Never tried
 
 **The windows of the systems with a real finger, face or PIN.** That needs a person, their account and a published domain. The code that calls Windows, macOS, iOS and Android is built and loads, and it answers when nothing can be asked, but no passkey was ever made through it. Before you publish, try on your own devices:
